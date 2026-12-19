@@ -16,7 +16,7 @@ format:
   gtag('config', 'G-3HLZHZMB0V');
 </script>
 
-<img alt="replicards logo" class="align-center" src="images/replicards_social_media_preview.jpg" style="width: 600px;">
+<img alt="replicards logo" class="align-center" src="images/replicards_social_media_preview.jpg" style="width: 100%; max-width: 600px; height: auto;">
 
 
 <center> Concept by [Elia Mascolo](https://eliamascolo.github.io/) and [Yseult Héjja-Brichard](https://yseulthb.github.io/) </center>
