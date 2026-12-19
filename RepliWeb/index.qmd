@@ -64,6 +64,8 @@ The templates were collected into a pile called the "generation record", which w
 
 Once each student has a new *template*, a new generation can start. The process is repeated until a desired number of generations is reached.
 
+![Fig. 4 - Recap graph](images/recap_graph.png)
+
 ### Recording results
 
 For each generation, the pile of *template* cards was collected (the "generation record"). Therefore, we had one pile of $N$ cards per generation (where $N$ is the number of students in the class). For each pile, the number of copies of each type of pattern was counted. Translated or rotated patterns count as the same pattern (see Fig 3).
@@ -76,7 +78,7 @@ The obtained counts were organized into a table.
 
 The class was composed of $24$ students ($N=24$). At generation 0, the "population" of *template* cards that had been distributed to the students was composed of the following three patterns (8 copies each):
 
-![Fig. 4 - The initial replicards provided to the students (generation 0) all belong to three types shown here: patterns A, B and C.](images/Patterns_A_B_C.jpg)
+![Fig. 5 - The initial replicards provided to the students (generation 0) all belong to three types shown here: patterns A, B and C.](images/Patterns_A_B_C.jpg)
 
 We named the patterns with the letters **A**, **B** and **C**.
 
@@ -139,11 +141,11 @@ plt.show()
 
 ##### Mutants at generation $1$:
 
-![Fig. 5 - At generation 1, five *replicards* did not belong to any of the initial patterns (A, B or C). Those five *replicards* were termed *mutants* and are shown here. They all seem variants of pattern C. Three of them are the same and are termed C$\alpha$. The other two are different types of mutants and are termed C$\beta$ and C$\gamma$.](images/mutants_gen1.jpg)
+![Fig. 6 - At generation 1, five *replicards* did not belong to any of the initial patterns (A, B or C). Those five *replicards* were termed *mutants* and are shown here. They all seem variants of pattern C. Three of them are the same and are termed C$\alpha$. The other two are different types of mutants and are termed C$\beta$ and C$\gamma$.](images/mutants_gen1.jpg)
 
 ##### Mutants at generation $2$:
 
-![Fig. 6 - The two mutants that survived to generation 2. They are both of type C$\beta$.](images/mutants_gen2.jpg){width=60%}
+![Fig. 7 - The two mutants that survived to generation 2. They are both of type C$\beta$.](images/mutants_gen2.jpg){width=60%}
 
 Thus, we updated the table to account for the mutants. This way, all the cards were counted at each generation. For simplicity, we categorized all the mutants under a single class named **X**.
 
@@ -295,7 +297,7 @@ A student suggested that eventually the population would be taken over by a *rep
 
 By inspecting the patterns found in the mutants (see the [Mutants](#Mutants) paragraph), we can infer their *phylogenetic tree*, which is a convenient way to represent how the *types* are related, analogous to family trees. In the tree below, we can see that all the mutants were descendants of pattern **C**. This is not too surprising because we reasoned that pattern **C** was the hardest to replicate and so the easiest to get wrong when trying to copy it. The mutants **C$\alpha$**, **C$\beta$** and **C$\gamma$** appeared at generation 1. We can also see that patterns **C$\alpha$** and **C$\gamma$** went extinct at generation 2.
 
-![Fig. 7 - Phylogenetic tree of the *mutant* replicards.](images/phylogenetic_tree_replicards.jpg)
+![Fig. 8 - Phylogenetic tree of the *mutant* replicards.](images/phylogenetic_tree_replicards.jpg)
 
 ---
 
