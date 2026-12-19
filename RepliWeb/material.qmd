@@ -15,11 +15,11 @@ filters:
 </script>
 
 
-## Replicards
+## Slides and printable replicard patterns for teachers
 
-The *replicards* were $7 \times 7$ square grids (of size 7 cm $\times$ 7 cm), printed on thick paper. The **X** marks on the cells were drawn by the students using pencils.
+Suggested slides to present after the *Replicards* activity to contextualize and connect with biology the concepts “discovered” by the students during the activity. [[Slides](images/replicards_teachers_slides.pptx)]
 
-We have made a [PDF file](images/PrintablePatterns.pdf) containing blank square grids and grids with the three different patterns to be printed if needed.
+We have also made a [PDF file](images/PrintablePatterns.pdf) containing blank square grids and grids with the three different patterns to be printed if needed.
 
 ## Simulations
 
@@ -38,7 +38,4 @@ For easier access, we have created this interface. One simply needs to modify th
   style="border: none;">
 </iframe>
 
-## Teacher slides
-
-Suggested slides to present after the *Replicards* activity to contextualize and connect with biology the concepts “discovered” by the students during the activity. [[Slides](images/replicards_teachers_slides.pptx)]
 
