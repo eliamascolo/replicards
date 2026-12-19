@@ -12,7 +12,7 @@
         "    toc: true\n",
         "---"
       ],
-      "id": "6e841c2f"
+      "id": "8ba55933"
     },
     {
       "cell_type": "markdown",
@@ -104,7 +104,7 @@
         "\n",
         "We can also visualize the number of **A**, **B** and **C** over generations through a line plot as follows."
       ],
-      "id": "a284d46e"
+      "id": "1c323f7f"
     },
     {
       "cell_type": "code",
@@ -124,7 +124,7 @@
         "plt.legend()\n",
         "plt.show()"
       ],
-      "id": "0de7740d",
+      "id": "fd9325dd",
       "execution_count": null,
       "outputs": []
     },
@@ -226,7 +226,7 @@
         "\n",
         "We import the needed code from the `replicards` library, as well as the `random` library as follows"
       ],
-      "id": "12da3ac1"
+      "id": "57b544f4"
     },
     {
       "cell_type": "code",
@@ -235,7 +235,7 @@
         "import random\n",
         "from replicards import Population, create"
       ],
-      "id": "3e0aaf2f",
+      "id": "0c547cd0",
       "execution_count": null,
       "outputs": []
     },
@@ -249,7 +249,7 @@
         "\n",
         "First, we set how many \"organisms\" per type are present at the beginning. Here we simulate the in-class experiment by setting three patterns, 8 copies each, for a total population size of $N=24$."
       ],
-      "id": "3e7a6550"
+      "id": "7995601c"
     },
     {
       "cell_type": "code",
@@ -259,7 +259,7 @@
         "n_b = 8  # Initial number of B\n",
         "n_c = 8  # Initial number of C"
       ],
-      "id": "04bd531e",
+      "id": "4732ff4e",
       "execution_count": null,
       "outputs": []
     },
@@ -269,7 +269,7 @@
       "source": [
         "Next, we can decide how easy it will be to replicate each type of pattern, by setting the expected (average) number of copies each pattern get at each generation."
       ],
-      "id": "2d1855df"
+      "id": "3f228aa5"
     },
     {
       "cell_type": "code",
@@ -279,7 +279,7 @@
         "w_b =  8  # Expected number of offspring for B per generation\n",
         "w_c =  4  # Expected number of offspring for C per generation"
       ],
-      "id": "ba92588c",
+      "id": "5352cdfb",
       "execution_count": null,
       "outputs": []
     },
@@ -291,7 +291,7 @@
         "\n",
         "We are now ready to run a computer simulation."
       ],
-      "id": "f8244d9c"
+      "id": "72e64ce3"
     },
     {
       "cell_type": "code",
@@ -324,7 +324,7 @@
         "# Plot results of the evolutionary simulation\n",
         "pop.plot_evolution()"
       ],
-      "id": "39eaddfe",
+      "id": "f3c8b7c3",
       "execution_count": null,
       "outputs": []
     },
@@ -395,7 +395,7 @@
         "\n",
         "We would like to thank the students of classes 3°A liceo scientifico and 1°Cl liceo classico (academic year 2024-2025) of the *Istituto Salesiano S. Ambrogio* in Milan and their science teacher Simone Assanelli for crash-testing our Replicards game. The results in this notebook were produced by these students."
       ],
-      "id": "381c1184"
+      "id": "553fce12"
     }
   ],
   "metadata": {
