@@ -207,7 +207,7 @@
     "href": "index.html#materials-and-methods",
     "title": "Replicards",
     "section": "Materials and Methods",
-    "text": "Materials and Methods\n\nReplicards\nThe replicards were \\(7 \\times 7\\) square grids (of size 7 cm \\(\\times\\) 7 cm), printed on thick paper. The X marks on the cells were drawn by the students using pencils.\nThose patterns were chosen to represent three levels of “difficulty” in reproducing them and have been validated with classes of 24 students. They should upscale well but might need to be modified for smaller classes to ensure differential evolutionary trajectories. One could simplify pattern A by reducing it to a single line of 3 or 4 mars in a row.\nWe have made a PDF file containing blank square grids and grids with the three different patterns to be printed if needed.\n\n\nSimulations\nThe code was written in Python and is available at https://github.com/eliamascolo/replicards.\nReplicards package: conda or pip"
+    "text": "Materials and Methods\n\nReplicards\nThe replicards were \\(7 \\times 7\\) square grids (of size 7 cm \\(\\times\\) 7 cm), printed on thick paper. The X marks on the cells were drawn by the students using pencils.\nThose patterns were chosen to represent three levels of “difficulty” in reproducing them and have been validated with classes of 24 students. They should upscale well but might need to be modified for smaller classes to ensure differential evolutionary trajectories. One could simplify pattern A by reducing it to a single line of 3 or 4 mars in a row.\nWe have made a PDF file containing blank square grids and grids with the three different patterns to be printed if needed.\n\n\nSimulations\nThe code was written in Python and is available at https://github.com/eliamascolo/replicards.\nReplicards package: conda or pip\nFor easier access, we have created an online interface. One simply needs to modify the parameters and click on “Run simulation”. Check the Material tab to start playing with it!"
   },
   {
     "objectID": "index.html#acknowledgements",
@@ -242,7 +242,7 @@
     "href": "material.html#simulations",
     "title": "Material",
     "section": "Simulations",
-    "text": "Simulations\nThe code was written in Python and is available at https://github.com/eliamascolo/replicards.\nReplicards package: conda or pip"
+    "text": "Simulations\nThe code was written in Python and is available at https://github.com/eliamascolo/replicards.\nReplicards package: conda or pip\nFor easier access, we have created this interface. One simply needs to modify the parameters and click on “Run simulation”. The interface will load below in a minute or so."
   },
   {
     "objectID": "material.html#teacher-slides",

@@ -317,6 +317,8 @@ The code was written in *Python* and is available at [https://github.com/eliamas
 
 Replicards package: [conda](https://anaconda.org/eliamascolo/replicards) or [pip](https://pypi.org/project/replicards/)
 
+For easier access, we have created an online interface. One simply needs to modify the parameters and click on "Run simulation". Check the [Material tab](material.qmd) to start playing with it!  
+
 
 ---
 
