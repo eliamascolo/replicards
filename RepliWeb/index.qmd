@@ -307,6 +307,8 @@ By inspecting the patterns found in the mutants (see the [Mutants](#Mutants) par
 
 The *replicards* were $7 \times 7$ square grids (of size 7 cm $\times$ 7 cm), printed on thick paper. The **X** marks on the cells were drawn by the students using pencils.
 
+Those patterns were chosen to represent three levels of "difficulty" in reproducing them and have been validated with classes of 24 students. They should upscale well but might need to be modified for smaller classes to ensure differential evolutionary trajectories. One could simplify pattern A by reducing it to a single line of 3 or 4 mars in a row. 
+
 We have made a [PDF file](images/PrintablePatterns.pdf) containing blank square grids and grids with the three different patterns to be printed if needed.
 
 ### Simulations

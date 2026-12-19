@@ -12,7 +12,7 @@
         "    toc: true\n",
         "---"
       ],
-      "id": "8ba55933"
+      "id": "af9a7ebc"
     },
     {
       "cell_type": "markdown",
@@ -104,7 +104,7 @@
         "\n",
         "We can also visualize the number of **A**, **B** and **C** over generations through a line plot as follows."
       ],
-      "id": "1c323f7f"
+      "id": "44da4af9"
     },
     {
       "cell_type": "code",
@@ -124,7 +124,7 @@
         "plt.legend()\n",
         "plt.show()"
       ],
-      "id": "fd9325dd",
+      "id": "061254fe",
       "execution_count": null,
       "outputs": []
     },
@@ -226,7 +226,7 @@
         "\n",
         "We import the needed code from the `replicards` library, as well as the `random` library as follows"
       ],
-      "id": "57b544f4"
+      "id": "28e587cd"
     },
     {
       "cell_type": "code",
@@ -235,7 +235,7 @@
         "import random\n",
         "from replicards import Population, create"
       ],
-      "id": "0c547cd0",
+      "id": "a133ac23",
       "execution_count": null,
       "outputs": []
     },
@@ -249,7 +249,7 @@
         "\n",
         "First, we set how many \"organisms\" per type are present at the beginning. Here we simulate the in-class experiment by setting three patterns, 8 copies each, for a total population size of $N=24$."
       ],
-      "id": "7995601c"
+      "id": "4843d938"
     },
     {
       "cell_type": "code",
@@ -259,7 +259,7 @@
         "n_b = 8  # Initial number of B\n",
         "n_c = 8  # Initial number of C"
       ],
-      "id": "4732ff4e",
+      "id": "2515d9ba",
       "execution_count": null,
       "outputs": []
     },
@@ -269,7 +269,7 @@
       "source": [
         "Next, we can decide how easy it will be to replicate each type of pattern, by setting the expected (average) number of copies each pattern get at each generation."
       ],
-      "id": "3f228aa5"
+      "id": "e662b7ca"
     },
     {
       "cell_type": "code",
@@ -279,7 +279,7 @@
         "w_b =  8  # Expected number of offspring for B per generation\n",
         "w_c =  4  # Expected number of offspring for C per generation"
       ],
-      "id": "5352cdfb",
+      "id": "c48e423f",
       "execution_count": null,
       "outputs": []
     },
@@ -291,7 +291,7 @@
         "\n",
         "We are now ready to run a computer simulation."
       ],
-      "id": "72e64ce3"
+      "id": "71bea890"
     },
     {
       "cell_type": "code",
@@ -324,7 +324,7 @@
         "# Plot results of the evolutionary simulation\n",
         "pop.plot_evolution()"
       ],
-      "id": "f3c8b7c3",
+      "id": "66cc62a0",
       "execution_count": null,
       "outputs": []
     },
@@ -380,6 +380,8 @@
         "\n",
         "The *replicards* were $7 \\times 7$ square grids (of size 7 cm $\\times$ 7 cm), printed on thick paper. The **X** marks on the cells were drawn by the students using pencils.\n",
         "\n",
+        "Those patterns were chosen to represent three levels of \"difficulty\" in reproducing them and have been validated with classes of 24 students. They should upscale well but might need to be modified for smaller classes to ensure differential evolutionary trajectories. One could simplify pattern A by reducing it to a single line of 3 or 4 mars in a row. \n",
+        "\n",
         "We have made a [PDF file](images/PrintablePatterns.pdf) containing blank square grids and grids with the three different patterns to be printed if needed.\n",
         "\n",
         "### Simulations\n",
@@ -395,15 +397,14 @@
         "\n",
         "We would like to thank the students of classes 3°A liceo scientifico and 1°Cl liceo classico (academic year 2024-2025) of the *Istituto Salesiano S. Ambrogio* in Milan and their science teacher Simone Assanelli for crash-testing our Replicards game. The results in this notebook were produced by these students."
       ],
-      "id": "553fce12"
+      "id": "74158085"
     }
   ],
   "metadata": {
     "kernelspec": {
-      "name": "python3",
+      "display_name": "Python 3",
       "language": "python",
-      "display_name": "Python 3 (ipykernel)",
-      "path": "/opt/anaconda3/share/jupyter/kernels/python3"
+      "name": "python3"
     }
   },
   "nbformat": 4,
