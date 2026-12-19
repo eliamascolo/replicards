@@ -1,5 +1,7 @@
 ---
 title: "Material"
+filters:
+  - shinylive
 ---
 
 <!-- Google tag (gtag.js) -->
@@ -24,6 +26,17 @@ We have made a [PDF file](images/PrintablePatterns.pdf) containing blank square 
 The code was written in *Python* and is available at [https://github.com/eliamascolo/replicards](https://github.com/eliamascolo/replicards).
 
 Replicards package: [conda](https://anaconda.org/eliamascolo/replicards) or [pip](https://pypi.org/project/replicards/)
+
+For easier access, we have created this interface. One simply needs to modify the parameters and click on "Run simulation". 
+*The interface will load below in a minute or so.*
+
+
+<iframe
+  src="evolution_export/"
+  width="100%"
+  height="900px"
+  style="border: none;">
+</iframe>
 
 ## Teacher slides
 

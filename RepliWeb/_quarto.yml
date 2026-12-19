@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - evolution_export/
 
 website:
   title: "Replicards"
