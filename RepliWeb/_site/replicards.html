@@ -147,13 +147,13 @@ window.Quarto = {
 <meta property="og:description" content="">
 <meta property="og:image" content="https://replicards.netlify.app/replicards_files/figure-html/cell-2-output-1.png">
 <meta property="og:site_name" content="Replicards">
-<meta property="og:image:height" content="489">
-<meta property="og:image:width" content="871">
+<meta property="og:image:height" content="245">
+<meta property="og:image:width" content="436">
 <meta name="twitter:title" content="">
 <meta name="twitter:description" content="">
 <meta name="twitter:image" content="https://replicards.netlify.app/replicards_files/figure-html/cell-2-output-1.png">
-<meta name="twitter:image-height" content="489">
-<meta name="twitter:image-width" content="871">
+<meta name="twitter:image-height" content="245">
+<meta name="twitter:image-width" content="436">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -180,6 +180,10 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Protocol</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./material.html"> 
+<span class="menu-text">Material</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
@@ -323,11 +327,16 @@ Concept by Elia Mascolo* and Yseult Héjja-Brichard
 <h4 class="anchored" data-anchor-id="the-competition-phase">3. The competition phase</h4>
 <p>The templates were collected into a pile called the “generation record”, which was put aside. Instead, the replicas were all put into a bag. The number of replicas largely exceeded the number of students. Each student was then randomly assigned a new <em>template</em> card randomly drawn from the bag. The remaining cards in the bag were discarded.</p>
 <p>Once each student has a new <em>template</em>, a new generation can start. The process is repeated until a desired number of generations is reached.</p>
+<div id="newfig">
+<pre><code>&lt;img src="iimages/recap_graph.png" alt="Recap graph." width="600"/&gt;
+&lt;figcaption style="color:blue"&gt; Fig. 4 - Recap image for the protocol. &lt;/figcaption&gt;</code></pre>
+</div>
+<p><br></p>
 </section>
 </section>
 <section id="recording-results" class="level3">
 <h3 class="anchored" data-anchor-id="recording-results">Recording results</h3>
-<p>For each generation, the pile of <em>template</em> cards was collected (the “generation record”). Therefore, we had one pile of <span class="math inline">\(N\)</span> cards per generation (where <span class="math inline">\(N\)</span> is the number of students in the class). For each pile, the number of copies of each type of pattern was counted. Translated or rotated patterns count as the same pattern (see Fig XXX).</p>
+<p>For each generation, the pile of <em>template</em> cards was collected (the “generation record”). Therefore, we had one pile of <span class="math inline">\(N\)</span> cards per generation (where <span class="math inline">\(N\)</span> is the number of students in the class). For each pile, the number of copies of each type of pattern was counted. Translated or rotated patterns count as the same pattern (see Fig. 3).</p>
 <p>The obtained counts were organized into a table.</p>
 <hr>
 </section>
@@ -337,7 +346,7 @@ Concept by Elia Mascolo* and Yseult Héjja-Brichard
 <p>The class was composed of <span class="math inline">\(24\)</span> students (<span class="math inline">\(N=24\)</span>). At generation 0, the “population” of <em>template</em> cards that had been distributed to the students was composed of the following three patterns (8 copies each):</p>
 <div id="newfig">
 <pre><code>&lt;img src="images/Patterns_A_B_C.jpg" alt="The initial replicards provided to the students." width="600"/&gt;
-&lt;figcaption style="color:blue"&gt; Fig. 4 - The initial replicards provided to the students (generation 0) all belong to three types shown here: patterns A, B and C. &lt;/figcaption&gt;</code></pre>
+&lt;figcaption style="color:blue"&gt; Fig. 5 - The initial replicards provided to the students (generation 0) all belong to three types shown here: patterns A, B and C. &lt;/figcaption&gt;</code></pre>
 </div>
 <p><br></p>
 <p>We named the patterns with the letters <strong>A</strong>, <strong>B</strong> and <strong>C</strong>.</p>
@@ -373,22 +382,22 @@ Concept by Elia Mascolo* and Yseult Héjja-Brichard
 </tbody>
 </table>
 <p>We can also visualize the number of <strong>A</strong>, <strong>B</strong> and <strong>C</strong> over generations through a line plot as follows.</p>
-<div id="7b78738b" class="cell" data-execution_count="1">
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>plt.rcParams[<span class="st">'figure.figsize'</span>] <span class="op">=</span> [<span class="dv">5</span>, <span class="fl">2.5</span>]</span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>plt.plot([<span class="dv">8</span>, <span class="dv">16</span>, <span class="dv">21</span>], label<span class="op">=</span><span class="st">'A'</span>)</span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>plt.plot([<span class="dv">8</span>,  <span class="dv">1</span>,  <span class="dv">1</span>], label<span class="op">=</span><span class="st">'B'</span>)</span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>plt.plot([<span class="dv">8</span>,  <span class="dv">2</span>,  <span class="dv">0</span>], label<span class="op">=</span><span class="st">'C'</span>)</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>plt.xticks(<span class="bu">list</span>(<span class="bu">range</span>(<span class="dv">3</span>)))</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">'generation'</span>)</span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">'number of individuals'</span>)</span>
-<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>plt.grid()</span>
-<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
-<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div id="f5faecf7" class="cell" data-execution_count="1">
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>plt.rcParams[<span class="st">'figure.figsize'</span>] <span class="op">=</span> [<span class="dv">5</span>, <span class="fl">2.5</span>]</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>plt.plot([<span class="dv">8</span>, <span class="dv">16</span>, <span class="dv">21</span>], label<span class="op">=</span><span class="st">'A'</span>)</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>plt.plot([<span class="dv">8</span>,  <span class="dv">1</span>,  <span class="dv">1</span>], label<span class="op">=</span><span class="st">'B'</span>)</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>plt.plot([<span class="dv">8</span>,  <span class="dv">2</span>,  <span class="dv">0</span>], label<span class="op">=</span><span class="st">'C'</span>)</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>plt.xticks(<span class="bu">list</span>(<span class="bu">range</span>(<span class="dv">3</span>)))</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">'generation'</span>)</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">'number of individuals'</span>)</span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>plt.grid()</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="replicards_files/figure-html/cell-2-output-1.png" width="436" height="245" class="figure-img"></p>
+<p><img src="replicards_files/figure-html/cell-2-output-1.png" class="img-fluid figure-img"></p>
 </figure>
 </div>
 </div>
@@ -416,7 +425,7 @@ Concept by Elia Mascolo* and Yseult Héjja-Brichard
 <h5 class="anchored" data-anchor-id="mutants-at-generation-1">Mutants at generation <span class="math inline">\(1\)</span>:</h5>
 <div id="newfig">
 <pre><code>&lt;img src="images/mutants_gen1.jpg" alt="Picture of the mutant replicards at generation 1." width="1000"/&gt;
-&lt;figcaption style="color:blue"&gt; Fig. 5 - At generation 1, five &lt;i&gt;replicards&lt;/i&gt; did not belong to any of the initial patterns (A, B or C). Those five &lt;i&gt;replicards&lt;/i&gt; were termed &lt;i&gt;mutants&lt;/i&gt; and are shown here. They all seem variants of pattern C. Three of them are the same and are termed C$\alpha$. The other two are different types of mutants and are termed C$\beta$ and C$\gamma$. &lt;/figcaption&gt;</code></pre>
+&lt;figcaption style="color:blue"&gt; Fig. 6 - At generation 1, five &lt;i&gt;replicards&lt;/i&gt; did not belong to any of the initial patterns (A, B or C). Those five &lt;i&gt;replicards&lt;/i&gt; were termed &lt;i&gt;mutants&lt;/i&gt; and are shown here. They all seem variants of pattern C. Three of them are the same and are termed C$\alpha$. The other two are different types of mutants and are termed C$\beta$ and C$\gamma$. &lt;/figcaption&gt;</code></pre>
 </div>
 <p><br></p>
 </section>
@@ -424,7 +433,7 @@ Concept by Elia Mascolo* and Yseult Héjja-Brichard
 <h5 class="anchored" data-anchor-id="mutants-at-generation-2">Mutants at generation <span class="math inline">\(2\)</span>:</h5>
 <div id="newfig">
 <pre><code>&lt;img src="images/mutants_gen2.jpg" alt="Picture of the mutant replicards at generation 2." width="400"/&gt;
-&lt;figcaption style="color:blue"&gt; Fig. 6 - The two mutants that survived to generation 2. They are both of type C$\beta$. &lt;/figcaption&gt;</code></pre>
+&lt;figcaption style="color:blue"&gt; Fig. 7 - The two mutants that survived to generation 2. They are both of type C$\beta$. &lt;/figcaption&gt;</code></pre>
 </div>
 <p><br></p>
 <p>Thus, we updated the table to account for the mutants. This way, all the cards were counted at each generation. For simplicity, we categorized all the mutants under a single class named <strong>X</strong>.</p>
@@ -497,64 +506,64 @@ Concept by Elia Mascolo* and Yseult Héjja-Brichard
 <p>We can use the programming language <em>Python</em> to run computer simulations of the <em>replicards</em>’ evolution, by importing the public Python library for the replicards (the source code is <a href="https://github.com/eliamascolo/replicards">here</a>). The code provides the following types of custom Python <em>classes</em> * <code>Organism</code> : objects of this class represent the individuals composing the population (like the <em>replicards</em>); they can <code>reproduce</code> (i.e., create a copy of themselves). * <code>Population</code> : this is a handy class that can be used to generate reports of the evolution of a population; it can visually summarize the results of a simulation with a plot.</p>
 <p>as well as the <em>create</em> function * <code>create</code> : a function that can be used to generate the initial population. It requires to specify three parameters: (1) the type of organism, i.e., whatever name that identifies that type; (2) the (expected) reproductive success of that type of organism; (3) the number of organisms of that type that must be created.</p>
 <p>We import the needed code from the <code>replicards</code> library, as well as the <code>random</code> library as follows</p>
-<div id="eeecac94" class="cell" data-execution_count="2">
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> evo_sim_objects <span class="im">import</span> Population, create</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div id="80719f18" class="cell" data-execution_count="2">
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> evo_sim_objects <span class="im">import</span> Population, create</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </section>
 <section id="settings" class="level3">
 <h3 class="anchored" data-anchor-id="settings">Settings</h3>
 <p>We can now set the initial condition (the population at “Generation 0”) for our evolutionary simulation.</p>
 <p>First, we set how many “organisms” per type are present at the beginning. Here we simulate the in-class experiment by setting three patterns, 8 copies each, for a total population size of <span class="math inline">\(N=24\)</span>.</p>
-<div id="6192b3fa" class="cell" data-execution_count="3">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>n_a <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of A</span></span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>n_b <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of B</span></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>n_c <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of C</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div id="21076fec" class="cell" data-execution_count="3">
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>n_a <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of A</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>n_b <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of B</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>n_c <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of C</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <p>Next, we can decide how easy it will be to replicate each type of pattern, by setting the expected (average) number of copies each pattern get at each generation.</p>
-<div id="006a7fff" class="cell" data-execution_count="4">
-<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>w_a <span class="op">=</span> <span class="dv">12</span>  <span class="co"># Expected number of offspring for A per generation</span></span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>w_b <span class="op">=</span>  <span class="dv">8</span>  <span class="co"># Expected number of offspring for B per generation</span></span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>w_c <span class="op">=</span>  <span class="dv">4</span>  <span class="co"># Expected number of offspring for C per generation</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div id="d09a49cb" class="cell" data-execution_count="4">
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>w_a <span class="op">=</span> <span class="dv">12</span>  <span class="co"># Expected number of offspring for A per generation</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>w_b <span class="op">=</span>  <span class="dv">8</span>  <span class="co"># Expected number of offspring for B per generation</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>w_c <span class="op">=</span>  <span class="dv">4</span>  <span class="co"># Expected number of offspring for C per generation</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </section>
 <section id="run-the-evolutionary-simulation" class="level3">
 <h3 class="anchored" data-anchor-id="run-the-evolutionary-simulation">Run the evolutionary simulation</h3>
 <p>We are now ready to run a computer simulation.</p>
-<div id="d0670207" class="cell" data-execution_count="5">
-<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Initialize population</span></span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>pop <span class="op">=</span> Population(create(<span class="st">'A'</span>, w_a, n_a) <span class="op">+</span></span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>                 create(<span class="st">'B'</span>, w_b, n_b) <span class="op">+</span></span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>                 create(<span class="st">'C'</span>, w_c, n_c))</span>
-<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Population size</span></span>
-<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>N <span class="op">=</span> pop.size</span>
-<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"The population size is N ="</span>, N)</span>
-<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Keep evolving until fixation is reached</span></span>
-<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="kw">not</span> pop.fixation:</span>
-<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Reproduction based on fitness</span></span>
-<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>    pop_offspring <span class="op">=</span> []</span>
-<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> org <span class="kw">in</span> pop.organisms:</span>
-<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a>        pop_offspring <span class="op">+=</span> org.reproduce()</span>
-<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a>    parents_and_offspring <span class="op">=</span> pop.organisms <span class="op">+</span> pop_offspring</span>
-<span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb11-19"><a href="#cb11-19" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Maintain population size constant at N, the environment's carrying capacity</span></span>
-<span id="cb11-20"><a href="#cb11-20" aria-hidden="true" tabindex="-1"></a>    new_pop <span class="op">=</span> random.sample(parents_and_offspring, N)</span>
-<span id="cb11-21"><a href="#cb11-21" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb11-22"><a href="#cb11-22" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Update the population</span></span>
-<span id="cb11-23"><a href="#cb11-23" aria-hidden="true" tabindex="-1"></a>    pop.update(new_pop)</span>
-<span id="cb11-24"><a href="#cb11-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-25"><a href="#cb11-25" aria-hidden="true" tabindex="-1"></a><span class="co"># Plot results of the evolutionary simulation</span></span>
-<span id="cb11-26"><a href="#cb11-26" aria-hidden="true" tabindex="-1"></a>pop.plot_evolution()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div id="30eba99f" class="cell" data-execution_count="5">
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Initialize population</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>pop <span class="op">=</span> Population(create(<span class="st">'A'</span>, w_a, n_a) <span class="op">+</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>                 create(<span class="st">'B'</span>, w_b, n_b) <span class="op">+</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>                 create(<span class="st">'C'</span>, w_c, n_c))</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Population size</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>N <span class="op">=</span> pop.size</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"The population size is N ="</span>, N)</span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Keep evolving until fixation is reached</span></span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a><span class="cf">while</span> <span class="kw">not</span> pop.fixation:</span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Reproduction based on fitness</span></span>
+<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>    pop_offspring <span class="op">=</span> []</span>
+<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> org <span class="kw">in</span> pop.organisms:</span>
+<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a>        pop_offspring <span class="op">+=</span> org.reproduce()</span>
+<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>    parents_and_offspring <span class="op">=</span> pop.organisms <span class="op">+</span> pop_offspring</span>
+<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Maintain population size constant at N, the environment's carrying capacity</span></span>
+<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>    new_pop <span class="op">=</span> random.sample(parents_and_offspring, N)</span>
+<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Update the population</span></span>
+<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a>    pop.update(new_pop)</span>
+<span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a><span class="co"># Plot results of the evolutionary simulation</span></span>
+<span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a>pop.plot_evolution()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>The population size is N = 24</code></pre>
 </div>
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="replicards_files/figure-html/cell-6-output-2.png" width="418" height="230" class="figure-img"></p>
+<p><img src="replicards_files/figure-html/cell-6-output-2.png" class="img-fluid figure-img"></p>
 </figure>
 </div>
 </div>
@@ -594,7 +603,7 @@ Concept by Elia Mascolo* and Yseult Héjja-Brichard
 <p>By inspecting the patterns found in the mutants (see the <a href="#Mutants">Mutants</a> paragraph), we can infer their <em>phylogenetic tree</em>, which is a convenient way to represent how the <em>types</em> are related, analogous to family trees. In the tree below, we can see that all the mutants were descendants of pattern <strong>C</strong>. This is not too surprising because we reasoned that pattern <strong>C</strong> was the hardest to replicate and so the easiest to get wrong when trying to copy it. The mutants <strong>C<span class="math inline">\(\alpha\)</span></strong>, <strong>C<span class="math inline">\(\beta\)</span></strong> and <strong>C<span class="math inline">\(\gamma\)</span></strong> appeared at generation 1. We can also see that patterns <strong>C<span class="math inline">\(\alpha\)</span></strong> and <strong>C<span class="math inline">\(\gamma\)</span></strong> went extinct at generation 2.</p>
 <div id="newfig">
 <pre><code>&lt;img src="images/phylogenetic_tree_replicards.jpg" alt="phylogenetic tree of the mutant replicards." width="1000"/&gt;
-&lt;figcaption style="color:blue"&gt; Fig. 7 - Phylogenetic tree of the &lt;i&gt;mutant&lt;/i&gt; replicards. &lt;/figcaption&gt;</code></pre>
+&lt;figcaption style="color:blue"&gt; Fig. 8 - Phylogenetic tree of the &lt;i&gt;mutant&lt;/i&gt; replicards. &lt;/figcaption&gt;</code></pre>
 </div>
 <p><br></p>
 <hr>
@@ -708,7 +717,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/replicards\.netlify\.app");
+      var filterRegex = new RegExp("https:\/\/replicards\.netlify\.app\/");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }

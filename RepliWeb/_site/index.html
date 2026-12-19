@@ -145,11 +145,11 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="– Replicards">
 <meta property="og:description" content="">
-<meta property="og:image" content="https://replicards.netlify.app/images/replicards_social_media_preview.jpg">
+<meta property="og:image" content="https://replicards.netlify.app//images/replicards_social_media_preview.jpg">
 <meta property="og:site_name" content="Replicards">
 <meta name="twitter:title" content="– Replicards">
 <meta name="twitter:description" content="">
-<meta name="twitter:image" content="https://replicards.netlify.app/images/replicards_social_media_preview.jpg">
+<meta name="twitter:image" content="https://replicards.netlify.app//images/replicards_social_media_preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -176,6 +176,10 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Protocol</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./material.html"> 
+<span class="menu-text">Material</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
@@ -293,6 +297,12 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <h4 class="anchored" data-anchor-id="the-competition-phase">3. The competition phase</h4>
 <p>The templates were collected into a pile called the “generation record”, which was put aside. Instead, the replicas were all put into a bag. The number of replicas largely exceeded the number of students. Each student was then randomly assigned a new <em>template</em> card randomly drawn from the bag. The remaining cards in the bag were discarded.</p>
 <p>Once each student has a new <em>template</em>, a new generation can start. The process is repeated until a desired number of generations is reached.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/recap_graph.png" class="img-fluid figure-img"></p>
+<figcaption>Fig. 4 - Recap graph</figcaption>
+</figure>
+</div>
 </section>
 </section>
 <section id="recording-results" class="level3">
@@ -308,7 +318,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/Patterns_A_B_C.jpg" class="img-fluid figure-img"></p>
-<figcaption>Fig. 4 - The initial replicards provided to the students (generation 0) all belong to three types shown here: patterns A, B and C.</figcaption>
+<figcaption>Fig. 5 - The initial replicards provided to the students (generation 0) all belong to three types shown here: patterns A, B and C.</figcaption>
 </figure>
 </div>
 <p>We named the patterns with the letters <strong>A</strong>, <strong>B</strong> and <strong>C</strong>.</p>
@@ -344,7 +354,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 </tbody>
 </table>
 <p>We can also visualize the number of <strong>A</strong>, <strong>B</strong> and <strong>C</strong> over generations through a line plot as follows.</p>
-<div id="40bf5b71" class="cell" data-execution_count="1">
+<div id="44ec28f9" class="cell" data-execution_count="1">
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>plt.rcParams[<span class="st">'figure.figsize'</span>] <span class="op">=</span> [<span class="dv">5</span>, <span class="fl">2.5</span>]</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>plt.plot([<span class="dv">8</span>, <span class="dv">16</span>, <span class="dv">21</span>], label<span class="op">=</span><span class="st">'A'</span>)</span>
@@ -359,7 +369,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="index_files/figure-html/cell-2-output-1.png" width="436" height="245" class="figure-img"></p>
+<p><img src="index_files/figure-html/cell-2-output-1.png" class="img-fluid figure-img"></p>
 </figure>
 </div>
 </div>
@@ -392,7 +402,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/mutants_gen1.jpg" class="img-fluid figure-img"></p>
-<figcaption>Fig. 5 - At generation 1, five <em>replicards</em> did not belong to any of the initial patterns (A, B or C). Those five <em>replicards</em> were termed <em>mutants</em> and are shown here. They all seem variants of pattern C. Three of them are the same and are termed C<span class="math inline">\(\alpha\)</span>. The other two are different types of mutants and are termed C<span class="math inline">\(\beta\)</span> and C<span class="math inline">\(\gamma\)</span>.</figcaption>
+<figcaption>Fig. 6 - At generation 1, five <em>replicards</em> did not belong to any of the initial patterns (A, B or C). Those five <em>replicards</em> were termed <em>mutants</em> and are shown here. They all seem variants of pattern C. Three of them are the same and are termed C<span class="math inline">\(\alpha\)</span>. The other two are different types of mutants and are termed C<span class="math inline">\(\beta\)</span> and C<span class="math inline">\(\gamma\)</span>.</figcaption>
 </figure>
 </div>
 </section>
@@ -401,7 +411,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/mutants_gen2.jpg" class="img-fluid figure-img" style="width:60.0%"></p>
-<figcaption>Fig. 6 - The two mutants that survived to generation 2. They are both of type C<span class="math inline">\(\beta\)</span>.</figcaption>
+<figcaption>Fig. 7 - The two mutants that survived to generation 2. They are both of type C<span class="math inline">\(\beta\)</span>.</figcaption>
 </figure>
 </div>
 <p>Thus, we updated the table to account for the mutants. This way, all the cards were counted at each generation. For simplicity, we categorized all the mutants under a single class named <strong>X</strong>.</p>
@@ -481,7 +491,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <li><code>create</code> : a function that can be used to generate the initial population. It requires to specify three parameters: (1) the type of organism, i.e., whatever name that identifies that type; (2) the (expected) reproductive success of that type of organism; (3) the number of organisms of that type that must be created.</li>
 </ul>
 <p>We import the needed code from the <code>replicards</code> library, as well as the <code>random</code> library as follows</p>
-<div id="f14be886" class="cell" data-execution_count="2">
+<div id="4ae08b98" class="cell" data-execution_count="2">
 <div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> random</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> replicards <span class="im">import</span> Population, create</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
@@ -490,13 +500,13 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <h3 class="anchored" data-anchor-id="settings">Settings</h3>
 <p>We can now set the initial condition (the population at “Generation 0”) for our evolutionary simulation.</p>
 <p>First, we set how many “organisms” per type are present at the beginning. Here we simulate the in-class experiment by setting three patterns, 8 copies each, for a total population size of <span class="math inline">\(N=24\)</span>.</p>
-<div id="dc87329b" class="cell" data-execution_count="3">
+<div id="a6856e4c" class="cell" data-execution_count="3">
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>n_a <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of A</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>n_b <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of B</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>n_c <span class="op">=</span> <span class="dv">8</span>  <span class="co"># Initial number of C</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <p>Next, we can decide how easy it will be to replicate each type of pattern, by setting the expected (average) number of copies each pattern get at each generation.</p>
-<div id="1fe49e0a" class="cell" data-execution_count="4">
+<div id="03e5ad17" class="cell" data-execution_count="4">
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>w_a <span class="op">=</span> <span class="dv">12</span>  <span class="co"># Expected number of offspring for A per generation</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>w_b <span class="op">=</span>  <span class="dv">8</span>  <span class="co"># Expected number of offspring for B per generation</span></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>w_c <span class="op">=</span>  <span class="dv">4</span>  <span class="co"># Expected number of offspring for C per generation</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -505,7 +515,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <section id="run-the-evolutionary-simulation" class="level3">
 <h3 class="anchored" data-anchor-id="run-the-evolutionary-simulation">Run the evolutionary simulation</h3>
 <p>We are now ready to run a computer simulation.</p>
-<div id="10e6f9bb" class="cell" data-execution_count="5">
+<div id="23a9d089" class="cell" data-execution_count="5">
 <div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Initialize population</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>pop <span class="op">=</span> Population(create(<span class="st">'A'</span>, w_a, n_a) <span class="op">+</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>                 create(<span class="st">'B'</span>, w_b, n_b) <span class="op">+</span></span>
@@ -538,7 +548,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="index_files/figure-html/cell-6-output-2.png" width="418" height="230" class="figure-img"></p>
+<p><img src="index_files/figure-html/cell-6-output-2.png" class="img-fluid figure-img"></p>
 </figure>
 </div>
 </div>
@@ -580,7 +590,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/phylogenetic_tree_replicards.jpg" class="img-fluid figure-img"></p>
-<figcaption>Fig. 7 - Phylogenetic tree of the <em>mutant</em> replicards.</figcaption>
+<figcaption>Fig. 8 - Phylogenetic tree of the <em>mutant</em> replicards.</figcaption>
 </figure>
 </div>
 <hr>
@@ -590,6 +600,7 @@ Concept by <a href="https://eliamascolo.github.io/">Elia Mascolo</a> and <a href
 <section id="replicards" class="level3">
 <h3 class="anchored" data-anchor-id="replicards">Replicards</h3>
 <p>The <em>replicards</em> were <span class="math inline">\(7 \times 7\)</span> square grids (of size 7 cm <span class="math inline">\(\times\)</span> 7 cm), printed on thick paper. The <strong>X</strong> marks on the cells were drawn by the students using pencils.</p>
+<p>Those patterns were chosen to represent three levels of “difficulty” in reproducing them and have been validated with classes of 24 students. They should upscale well but might need to be modified for smaller classes to ensure differential evolutionary trajectories. One could simplify pattern A by reducing it to a single line of 3 or 4 mars in a row.</p>
 <p>We have made a <a href="images/PrintablePatterns.pdf">PDF file</a> containing blank square grids and grids with the three different patterns to be printed if needed.</p>
 </section>
 <section id="simulations" class="level3">
@@ -697,7 +708,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/replicards\.netlify\.app");
+      var filterRegex = new RegExp("https:\/\/replicards\.netlify\.app\/");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
